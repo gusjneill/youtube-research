@@ -1,9 +1,6 @@
 name: Daily YouTube Ideas
 
 on:
-  schedule:
-    - cron: "0 22 * * *"   # 8am AEST primary
-    - cron: "0 4 * * *"    # 2pm AEST backup (catches GitHub cron skips)
   workflow_dispatch: {}
 
 jobs:
